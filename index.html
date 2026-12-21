@@ -11,6 +11,8 @@
         header {background-color: #2c3e50;color: #fff;padding: 14px;text-align: center;}
         header h1 {font-size: clamp(1.3rem, 4vw, 1.8rem);font-weight: 500;}
         main {padding: 16px 12px;}
+        .notice {background: #fff8f0;border: 1px solid #f0d9b5;border-left: 3px solid #e67e22;border-radius: 6px;padding: 10px 12px;margin-bottom: 16px;color: #7a4a12;}
+        .notice p {font-size: 0.88rem;line-height: 1.6;}
         .section-title {text-align: center;color: #2c3e50;font-size: clamp(1rem, 3vw, 1.25rem);margin-bottom: 4px;}
         .section-desc {text-align: center;color: #666;font-size: 0.85rem;margin-bottom: 16px;padding: 0 5px;}
         .lines-container {display: grid;grid-template-columns: repeat(2, 1fr);gap: 10px;}
@@ -33,6 +35,9 @@
             <h1 id="site-title">Reader阅读站</h1>
         </header>
         <main>
+            <div class="notice">
+                <p>网站遭受攻击，现已更新后端，访问和注册请于微信或HEMS获取访问码和邀请码。</p>
+            </div>
             <h2 class="section-title">线路选择</h2>
             <p class="section-desc">电脑端无法正确检测连通性，全部异常为正常情况</p>
             <div class="lines-container" id="lines-container"></div>
