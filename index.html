@@ -286,7 +286,7 @@ global.__pureCrypto={sha256:sha256, pbkdf2:pbkdf2Sha256, aesGcmDecrypt:aesGcmDec
   }
   btn.addEventListener("click", unlock);
   input.addEventListener("keydown", function (e) { if (e.key === "Enter") unlock(); });
-  autoUnlock();
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", autoUnlock); else autoUnlock();
 })();
     </script>
 </body>
